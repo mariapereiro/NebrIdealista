@@ -75,7 +75,7 @@ app.delete('/nebrIdealista/perfil/megusta/:idInmueble',(req,res)=>{
     res.sent("Ruta de perfil y sus me gustas")
 })
 
-//formulario
+//formularios
 
 app.get('/nebrIdealista/perfil/formulario-companiero',(req,res)=>{
     res.sent("Ruta de formulario compañero")
@@ -156,3 +156,52 @@ app.put('/nebrIdealista/:id_inmueble', (req, res) => {
 app.delete('/nebrIdealista/:id_inmueble', (req, res) => {
     res.send("Ruta de eliminar inmueble " + req.params.id_inmueble)
 })
+
+
+
+//Suscripcion
+
+app.get('/nebrIdealista/suscripcion', (req, res) => {
+  res.send('Muestra las mejores que tendrías con la suscripción')
+});
+
+
+app.post('/nebrIdealista/suscripcion',(req, res) => {
+  res.send('Compras la suscripción')
+})
+
+app.delete('/nebrIdealista/suscripcion',(req, res) => {
+  res.send('Cancelar la suscripción')
+})
+
+
+//Incidencias
+app.get('/nebrIdealista/incidencias', (req, res) => {
+  res.send('Muestra las incidencias de los usuarios')
+});
+
+app.post('/nebrIdealista/incidencias', (req, res) => {
+  res.send('Creas una incidencia')
+});
+
+app.delete('/nebrIdealista/incidencias', (req, res) => {
+  res.send('Borrar una incidencia')
+});
+
+//Inicio de sesión
+app.get('/nebrIdealista/login', (req, res) => {
+  res.send('Muestra el formulario de inicio de sesión')
+});
+
+app.post('/nebrIdealista/login', (req, res) => {
+  res.send('Envía el formulario con los datos para iniciar sesión')
+});
+
+//Crear cuenta
+app.get('/nebrIdealista/crear-cuenta', (req, res) => {
+  res.send('Muestra el formulario para crear una cuenta')
+});
+
+app.post('/nebrIdealista/crear-cuenta', (req, res) => {
+  res.send('Envía el formulario con los datos para crear una cuenta')
+});
