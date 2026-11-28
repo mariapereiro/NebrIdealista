@@ -258,6 +258,7 @@ CREATE TABLE valoracion (
   FOREIGN KEY (id_autor) REFERENCES usuario(id_usuario) ON DELETE CASCADE
 );
 
+/*
 CARDINALIDAD
 Inmueble — Habitacion: 1 : N
 Inmueble — Localizacion: 1 : 1
@@ -285,7 +286,9 @@ Inmueble — Valoracion: 1: N
 
 Inmueble — inmueble_categoria: 1:N
 categorias_extras — inmueble_categoria: 1:N
- 
+*/
+
+/*
 
 /* USUARIOS Y PERFILES DE COMPAÑEROS */
 
@@ -478,3 +481,4 @@ VALUES ('Problema con el anuncio','La información del anuncio no coincide con l
 SELECT id_incidencia, tipo, descripcion, fecha_creacion, estado
 FROM incidencias
 WHERE estado IN ('abierta', 'en_revision');
+*/
