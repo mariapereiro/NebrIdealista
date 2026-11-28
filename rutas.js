@@ -88,3 +88,71 @@ app.get('/nebrIdealista/perfil/formulario-anunciante',(req,res)=>{
 app.get('/nebrIdealista/perfil/formulario-buscador',(req,res)=>{
     res.sent("Ruta de formulario buscador")
 })
+
+
+// repartir gastos y renta
+app.get('/nebrIdealista/repartir-gastos-renta', (req, res) => {
+    res.send("Ruta de repartir gastos y renta")
+})
+
+app.get('/nebrIdealista/repartir-gastos-renta/aniadir-gasto', (req, res) => {
+    res.send("Ruta de formulario añadir gasto")
+})
+
+app.post('/nebrIdealista/repartir-gastos-renta/aniadir-gasto', (req, res) => {
+    res.send("Ruta de añadir gasto")
+})
+
+app.put('/nebrIdealista/repartir-gastos-renta/modificar-gasto', (req, res) => {
+    res.send("Ruta de modificar gasto")
+})
+
+app.delete('/nebrIdealista/repartir-gastos-renta/eliminar-gasto', (req, res) => {
+    res.send("Ruta de eliminar gasto")
+})
+
+
+// tareas del hogar
+app.get('/nebrIdealista/tareas-hogar', (req, res) => {
+    res.send("Ruta de tareas del hogar")
+})
+
+app.get('/nebrIdealista/tareas-hogar/aniadir-tarea', (req, res) => {
+    res.send("Ruta de formulario añadir tarea")
+})
+
+app.post('/nebrIdealista/tareas-hogar/aniadir-tarea', (req, res) => {
+    res.send("Ruta de añadir tarea")
+})
+
+app.put('/nebrIdealista/tareas-hogar/modificar-tarea', (req, res) => {
+    res.send("Ruta de modificar tarea")
+})
+
+app.delete('/nebrIdealista/tareas-hogar/eliminar-tarea', (req, res) => {
+    res.send("Ruta de eliminar tarea")
+})
+
+
+// valoraciones
+app.post('/nebrIdealista/valoracion-de-inmuebles', (req, res) => {
+    res.send("Ruta de valoración de inmuebles")
+})
+
+app.post('/nebrIdealista/valoracion-de-companiero-piso', (req, res) => {
+    res.send("Ruta de valoración de compañero de piso")
+})
+
+
+// inmueble
+app.get('/nebrIdealista/:id_inmueble', (req, res) => {
+    res.send("Ruta de mostrar inmueble " + req.params.id_inmueble)
+})
+
+app.put('/nebrIdealista/:id_inmueble', (req, res) => {
+    res.send("Ruta de modificar inmueble " + req.params.id_inmueble)
+})
+
+app.delete('/nebrIdealista/:id_inmueble', (req, res) => {
+    res.send("Ruta de eliminar inmueble " + req.params.id_inmueble)
+})
