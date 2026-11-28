@@ -75,7 +75,7 @@ app.delete('/nebrIdealista/perfil/megusta/:idInmueble',(req,res)=>{
     res.sent("Ruta de perfil y sus me gustas")
 })
 
-//formulario
+//formularios
 
 app.get('/nebrIdealista/perfil/formulario-companiero',(req,res)=>{
     res.sent("Ruta de formulario compañero")
