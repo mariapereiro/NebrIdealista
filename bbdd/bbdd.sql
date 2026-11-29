@@ -59,6 +59,7 @@ CREATE TABLE gasto_compartido (
   FOREIGN KEY (id_inmueble) REFERENCES inmueble(id_inmueble) ON DELETE CASCADE
 );
 
+
 CREATE TABLE gasto_usuario (
   id_gasto_usuario INT AUTO_INCREMENT PRIMARY KEY,
   id_usuario INT NOT NULL,
@@ -112,7 +113,6 @@ CREATE TABLE inmueble (
   estado_reserva ENUM('solicitada', 'confirmada', 'realizada', 'cancelada') NOT NULL,
   FOREIGN KEY (id_usuario) REFERENCES usuario(id_usuario) ON DELETE CASCADE,
   FOREIGN KEY (id_localizacion) REFERENCES localizacion(id_localizacion) ON DELETE CASCADE
-
 );
 
 CREATE TABLE inmueble_categoria (
