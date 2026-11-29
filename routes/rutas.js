@@ -2,8 +2,6 @@ import express from 'express'
 import helmet from 'helmet'
 app.use(helmet())
 
-//import json de bbdd
-
 //puertos
 
 app.listen(PORT, ()=>{
@@ -18,6 +16,8 @@ const myLogger=(req,res,next) =>{
 app.use(myLogger);
 
 app.use(express.static(PUBLICA));
+
+
 
 //rutas
 
