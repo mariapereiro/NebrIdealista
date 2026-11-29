@@ -16,6 +16,7 @@ CREATE TABLE usuario  (
 CREATE TABLE perfil_companiero (
   id_perfil INT AUTO_INCREMENT PRIMARY KEY,
   id_usuario INT UNIQUE,
+  localidad VARCHAR(100) NOT NULL,
   ocupacion VARCHAR(100),
   fumador ENUM('si','no') NOT NULL,
   mascota ENUM('si','no') NOT NULL,
