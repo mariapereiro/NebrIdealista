@@ -53,6 +53,9 @@ app.get('/nebrIdealista/alquiler-tipoInmueble/provincia/zona',(req,res)=>{
 app.get('/nebrIdealista/alquiler-tipoInmueble/provincia/zona/:categoria',(req,res)=>{
     res.sent("Ruta de alquiler de tipo de inmueble por provincia, zona y categoria")
 })
+
+
+
 //perfil
 
 app.get('/nebrIdealista/perfil',(req,res)=>{
@@ -91,23 +94,23 @@ app.get('/nebrIdealista/perfil/formulario-buscador',(req,res)=>{
 
 
 // repartir gastos y renta
-app.get('/nebrIdealista/repartir-gastos-renta', (req, res) => {
+app.get('/nebrIdealista/gastos-renta', (req, res) => {
     res.send("Ruta de repartir gastos y renta")
 })
 
-app.get('/nebrIdealista/repartir-gastos-renta/aniadir-gasto', (req, res) => {
+app.get('/nebrIdealista/gastos-renta', (req, res) => {
     res.send("Ruta de formulario añadir gasto")
 })
 
-app.post('/nebrIdealista/repartir-gastos-renta/aniadir-gasto', (req, res) => {
+app.post('/nebrIdealista/gastos-renta', (req, res) => {
     res.send("Ruta de añadir gasto")
 })
 
-app.put('/nebrIdealista/repartir-gastos-renta/modificar-gasto', (req, res) => {
+app.put('/nebrIdealista/gastos-renta', (req, res) => {
     res.send("Ruta de modificar gasto")
 })
 
-app.delete('/nebrIdealista/repartir-gastos-renta/eliminar-gasto', (req, res) => {
+app.delete('/nebrIdealista/gastos-renta', (req, res) => {
     res.send("Ruta de eliminar gasto")
 })
 
@@ -117,19 +120,19 @@ app.get('/nebrIdealista/tareas-hogar', (req, res) => {
     res.send("Ruta de tareas del hogar")
 })
 
-app.get('/nebrIdealista/tareas-hogar/aniadir-tarea', (req, res) => {
+app.get('/nebrIdealista/tareas-hogar', (req, res) => {
     res.send("Ruta de formulario añadir tarea")
 })
 
-app.post('/nebrIdealista/tareas-hogar/aniadir-tarea', (req, res) => {
+app.post('/nebrIdealista/tareas-hogar', (req, res) => {
     res.send("Ruta de añadir tarea")
 })
 
-app.put('/nebrIdealista/tareas-hogar/modificar-tarea', (req, res) => {
+app.put('/nebrIdealista/tareas-hogar', (req, res) => {
     res.send("Ruta de modificar tarea")
 })
 
-app.delete('/nebrIdealista/tareas-hogar/eliminar-tarea', (req, res) => {
+app.delete('/nebrIdealista/tareas-hogar', (req, res) => {
     res.send("Ruta de eliminar tarea")
 })
 
