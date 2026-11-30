@@ -1,4 +1,5 @@
 import express from 'express';
+const app = express();
 
 let PORT = 4004;
 const PUBLICA = 'publica';
@@ -6,20 +7,6 @@ const PUBLICA = 'publica';
 import helmet from 'helmet';
 app.use(helmet());
 
-//puertos
-
-app.listen(PORT, ()=>{
-    console.log(`App running in port ${PORT}`);
-});
-
-const myLogger=(req,res,next) =>{
-    console.log(`Logger: ${req.method} ${req.originalUrl}`)
-    next();
-};
-
-app.use(myLogger);
-
-app.use(express.static(PUBLICA));
 
 
 //Importar js de cada endpoint
@@ -88,3 +75,17 @@ app.use("/rooMatch", crear_cuenta);
 
 
 
+//puertos
+
+app.listen(PORT, ()=>{
+    console.log(`App running in port ${PORT}`);
+});
+
+const myLogger=(req,res,next) =>{
+    console.log(`Logger: ${req.method} ${req.originalUrl}`)
+    next();
+};
+
+app.use(myLogger);
+
+app.use(express.static(PUBLICA));
