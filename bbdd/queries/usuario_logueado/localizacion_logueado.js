@@ -2,6 +2,4 @@
 
 
 
-/*Modificar localización*/
-
-
+/*Añadir localización*/
