@@ -7,6 +7,11 @@ const PUBLICA = 'publica';
 import helmet from 'helmet';
 app.use(helmet());
 
+import dotentv from 'dotenv';
+dotentv.config();
+
+//Permite manejar JSON en las solicitudes
+app.use(express.json());
 
 
 //Importar js de cada endpoint
