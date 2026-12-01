@@ -7,6 +7,7 @@ const buscarDatosPerfil = (id_usuario) => {
   const consultaDatosUsuario = 'SELECT * FROM usuario WHERE id_usuario = ?';
 
   conexion.getConnection(function (err, conex) {
+    //Convertimos id usuario en un array ya que mysql espera asi la ?
     conex.query(consultaDatosUsuario, [id_usuario], function (error, datos) {
       if (error) throw error;
       else {
@@ -22,7 +23,7 @@ const buscarDatosPerfil = (id_usuario) => {
 
 }
 
-buscarDatosPerfil(1);
+buscarDatosPerfil(2);
 
 /* Buscar compañeros según sus preferencias  */
 
