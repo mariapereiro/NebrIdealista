@@ -17,6 +17,7 @@ import compra_alquiler from './tablas/compra_alquiler.js';
 import inmueble_foto from './tablas/inmueble_foto.js';
 import me_gusta from './tablas/me_gusta.js';
 import mensaje from './tablas/mensaje.js';
+import inmueble_categoria from './tablas/inmueble_categoria.js';
 import precio from './tablas/precio.js';
 import valoracion from './tablas/valoracion.js';
 
