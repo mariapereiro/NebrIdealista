@@ -20,7 +20,8 @@ const buscarDatosPerfil = (id_usuario) => {
 
   })
 }
-buscarDatosPerfil(2);
+
+buscarDatosPerfil(1);
 
 
 /*Añadir un usuario nuevo */
@@ -41,39 +42,5 @@ buscarDatosPerfil(2);
 
 
 export default buscarDatosPerfil;
-
-
-
-
-
-/*
-QUERIES
-
-
-/*Añadir un usuario nuevo 
-
-INSERT INTO usuario (nombre, apellido1, apellido2, email, telefono, edad, genero, presupuesto_max, tipo_usuario) 
-VALUES (?,?,?,?,?,?,?,?,?);
-
-*/
-
-
-
-/* Modificar datos del usuario
-UPDATE usuario SET ? = ? WHERE id_usuario = ?;
-
-*/
-
-
-/* Eliminar usuario 
-
-DELETE FROM usuario WHERE id_usuario = ?;
-*/
-
-
-
-
-
-
 
 
