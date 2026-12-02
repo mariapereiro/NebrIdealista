@@ -5,7 +5,8 @@ const usuario = "CREATE TABLE usuario (" +
   "apellido1 VARCHAR(200) NOT NULL," +
   "apellido2 VARCHAR(200) NOT NULL," +
   "email VARCHAR(200) NOT NULL," +
-  "telefono VARCHAR(9)," +
+  "tipo_red_social ENUM('instagram','linkedin','facebook'),"+
+  "usuario_red_social VARCHAR(9)," +
   "edad TINYINT NOT NULL," +
   "genero ENUM('masculino', 'femenino')," +
   "presupuesto_max DECIMAL(10,2)," +
