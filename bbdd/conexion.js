@@ -6,7 +6,7 @@ const conexion = mysql.createPool({
   host: 'localhost',
   user: 'root',
   password: '',
-  database: 'nebridealista'
+  database: 'roomatch'
 });
 
 
