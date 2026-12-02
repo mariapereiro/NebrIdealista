@@ -8,7 +8,6 @@ const tarea_hogar = "CREATE TABLE tarea_hogar (" +
   "fecha_asignacion DATE NOT NULL," +
   "fecha_limite DATE," +
   "estado ENUM('pendiente','finalizada') DEFAULT 'pendiente'," +
-  "FOREIGN KEY (id_usuario) REFERENCES usuario(id_usuario) ON DELETE CASCADE," +
-  "FOREIGN KEY (id_inmueble) REFERENCES inmueble(id_inmueble) ON DELETE CASCADE);"
+  "FOREIGN KEY (id_usuario) REFERENCES usuario(id_usuario) ON DELETE CASCADE);"
 
 export default tarea_hogar;

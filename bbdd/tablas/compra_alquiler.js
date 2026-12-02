@@ -6,9 +6,7 @@ const compra_alquiler = "CREATE TABLE compra_alquiler (" +
   "estado ENUM('reservada', 'en tramite', 'completada', 'cancelada') NOT NULL DEFAULT 'reservada'," +
   "id_inmueble INT," +
   "id_usuario INT," +
-  "id_habitacion INT NOT NULL," +
   "FOREIGN KEY (id_inmueble) REFERENCES inmueble(id_inmueble) ON DELETE CASCADE," +
-  "FOREIGN KEY (id_habitacion) REFERENCES habitacion(id_habitacion) ON DELETE CASCADE," +
   "FOREIGN KEY (id_usuario) REFERENCES usuario(id_usuario) ON DELETE CASCADE);"
 
 export default compra_alquiler;
